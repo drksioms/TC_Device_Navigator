@@ -1,0 +1,126 @@
+[
+  {
+    "id": "post_rosc",
+    "label": "心停止・心拍再開後",
+    "reimbursement": [
+      {
+        "code": "L008-2",
+        "points": 12200,
+        "unit": "per_day",
+        "maxDays": 3
+      }
+    ],
+    "criteria": [
+      "直腸温36℃以下",
+      "24時間以上維持"
+    ],
+    "deviceIds": [
+      "icy",
+      "cool_line",
+      "arctic_sun",
+      "medi_therm"
+    ],
+    "warnings": [
+      "COOL LINE材料償還は別途確認"
+    ]
+  },
+  {
+    "id": "severe_tbi_ttm",
+    "label": "重症頭部外傷（体温維持）",
+    "reimbursement": [
+      {
+        "code": "L008-2",
+        "points": 12200,
+        "unit": "per_day",
+        "maxDays": 3
+      }
+    ],
+    "criteria": [
+      "GCS 8以下",
+      "脳浮腫または頭蓋内血腫",
+      "直腸温36℃以下",
+      "24時間以上維持",
+      "ICP monitoring必須"
+    ],
+    "deviceIds": [
+      "icy",
+      "cool_line",
+      "arctic_sun",
+      "medi_therm"
+    ],
+    "warnings": [
+      "COOL LINE材料77,400円は算定実績ありだが厚労省正式見解待ち"
+    ]
+  },
+  {
+    "id": "sah_tbi_fever",
+    "label": "SAH／頭部外傷の発熱管理",
+    "reimbursement": [
+      {
+        "code": "L008-3-1",
+        "points": 5000,
+        "unit": "per_course"
+      }
+    ],
+    "criteria": [
+      "急性重症脳障害を伴う発熱"
+    ],
+    "deviceIds": [
+      "cool_line"
+    ],
+    "warnings": []
+  },
+  {
+    "id": "severe_heatstroke",
+    "label": "重症熱中症",
+    "reimbursement": [
+      {
+        "code": "L008-3-1",
+        "points": 5000,
+        "unit": "per_course"
+      },
+      {
+        "code": "L008-3-2",
+        "points": 11000,
+        "unit": "per_course"
+      }
+    ],
+    "criteria": [
+      "深部体温40℃以上",
+      "GCS 8以下"
+    ],
+    "deviceIds": [
+      "cool_line",
+      "arctic_sun",
+      "medi_therm"
+    ],
+    "warnings": []
+  },
+  {
+    "id": "accidental_hypothermia",
+    "label": "偶発性低体温症",
+    "reimbursement": [
+      {
+        "code": "L008-3-1",
+        "points": 5000,
+        "unit": "per_course"
+      },
+      {
+        "code": "L008-3-2",
+        "points": 11000,
+        "unit": "per_course"
+      }
+    ],
+    "criteria": [
+      "深部体温32℃以下"
+    ],
+    "deviceIds": [
+      "icy",
+      "arctic_sun",
+      "medi_therm"
+    ],
+    "warnings": [
+      "血管内カテーテルの材料償還は要確認"
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "icy",
+    "name": "ICY",
+    "system": "Thermogard",
+    "category": "体温管理型カテーテル",
+    "availableAtTobu": true,
+    "materialReimbursementYen": 81100,
+    "useDurationDays": 4,
+    "notes": [
+      "L008-2での材料償還は確実"
+    ]
+  },
+  {
+    "id": "cool_line",
+    "name": "COOL LINE",
+    "system": "Thermogard",
+    "category": "発熱管理型カテーテル",
+    "availableAtTobu": true,
+    "materialReimbursementYen": 77400,
+    "useDurationDays": 7,
+    "notes": [
+      "L008-2処置料は治療要件で判断",
+      "TBIでL008-2併算定実績あり",
+      "厚労省正式見解待ち"
+    ]
+  },
+  {
+    "id": "arctic_sun",
+    "name": "Arctic Sun",
+    "system": "Arctic Sun 5000",
+    "category": "体表面フィードバック制御",
+    "availableAtTobu": true,
+    "materialReimbursementYen": null,
+    "reuse": false,
+    "notes": [
+      "L008-2で使用可能",
+      "L008-3②対象機器区分"
+    ]
+  },
+  {
+    "id": "medi_therm",
+    "name": "Medi-Therm",
+    "system": "Medi-Therm III",
+    "category": "ウォーターブランケット",
+    "availableAtTobu": true,
+    "materialReimbursementYen": null,
+    "reuse": true,
+    "notes": [
+      "東部病院では再使用型",
+      "L008-2で使用可能",
+      "L008-3②対象機器区分"
+    ]
+  }
+]
