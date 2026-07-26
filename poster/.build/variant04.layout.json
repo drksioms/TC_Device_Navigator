@@ -1,0 +1,6490 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/0r0fvr",
+    "id": "0r0fvr",
+    "slide": 1,
+    "layoutId": "336a9c80-2924-4574-91af-af7881d5f670",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "3b73dd8a-997b-4904-ba89-f58e6ff6b5e5",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FBF9F4",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1587,
+      "height": 2245
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "336a9c80-2924-4574-91af-af7881d5f670",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "3b73dd8a-997b-4904-ba89-f58e6ff6b5e5",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "3b73dd8a-997b-4904-ba89-f58e6ff6b5e5",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/id07mlw7",
+      "id": "1",
+      "name": "mast",
+      "bbox": [
+        0,
+        0,
+        1587,
+        330
+      ],
+      "geometry": "rect",
+      "fillColor": "#F4F0E8",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/50b6xgfy",
+      "id": "2",
+      "name": "mastline",
+      "bbox": [
+        72,
+        44,
+        1443,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4zipoved",
+      "id": "3",
+      "name": "small",
+      "bbox": [
+        74,
+        60,
+        600,
+        28
+      ],
+      "geometry": "rect",
+      "text": "CLINICAL REFERENCE · 2026",
+      "textPreview": "CLINICAL REFERENCE · 2026",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "CLINICAL REFERENCE · 2026"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "CLINICAL REFERENCE · 2026",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "CLINICAL REFERENCE · 2026",
+              "fontSize": 15,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/va9or6xw",
+      "id": "4",
+      "name": "title",
+      "bbox": [
+        72,
+        96,
+        780,
+        92
+      ],
+      "geometry": "rect",
+      "text": "体温管理療法",
+      "textPreview": "体温管理療法",
+      "resolvedFontSize": 64,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 64,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "体温管理療法"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "体温管理療法",
+          "resolvedTextStyle": {
+            "fontSize": 64,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "体温管理療法",
+              "fontSize": 64,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u907i1gb",
+      "id": "5",
+      "name": "sub",
+      "bbox": [
+        76,
+        194,
+        720,
+        44
+      ],
+      "geometry": "rect",
+      "text": "疾患別 保険適応・デバイスガイド",
+      "textPreview": "疾患別 保険適応・デバイスガイド",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 28,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "疾患別 保険適応・デバイスガイド"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "疾患別 保険適応・デバイスガイド",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "疾患別 保険適応・デバイスガイド",
+              "fontSize": 28,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcr6tgfm",
+      "id": "6",
+      "name": "names",
+      "bbox": [
+        76,
+        250,
+        900,
+        35
+      ],
+      "geometry": "rect",
+      "text": "L008-2 体温維持療法　｜　L008-3 体温調節療法",
+      "textPreview": "L008-2 体温維持療法　｜　L008-3 体温調節療法",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-2 体温維持療法　｜　L008-3 体温調節療法"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-2 体温維持療法　｜　L008-3 体温調節療法",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2 体温維持療法　｜　L008-3 体温調節療法",
+              "fontSize": 20,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wbipkbe1",
+      "id": "7",
+      "name": "year",
+      "bbox": [
+        1190,
+        88,
+        325,
+        90
+      ],
+      "geometry": "rect",
+      "text": "令和8年度\n診療報酬対応",
+      "textPreview": "令和8年度 | 診療報酬対応",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 25,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "令和8年度"
+          },
+          {
+            "index": 2,
+            "text": "診療報酬対応"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "令和8年度",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "令和8年度",
+              "fontSize": 25,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "診療報酬対応",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "診療報酬対応",
+              "fontSize": 25,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/f6t83ax0",
+      "id": "8",
+      "name": "legend",
+      "bbox": [
+        900,
+        238,
+        615,
+        38
+      ],
+      "geometry": "rect",
+      "text": "青：診療報酬　緑：デバイス　橙：材料償還　赤：必須・注意",
+      "textPreview": "青：診療報酬　緑：デバイス　橙：材料償還　赤：必須・注意",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "青：診療報酬　緑：デバイス　橙：材料償還　赤：必須・注意"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "青：診療報酬　緑：デバイス　橙：材料償還　赤：必須・注意",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#6D8172",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "青：診療報酬　緑：デバイス　橙：材料償還　赤：必須・注意",
+              "fontSize": 17,
+              "color": "#6D8172",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e5k7u5wf",
+      "id": "9",
+      "name": "section",
+      "bbox": [
+        72,
+        352,
+        400,
+        50
+      ],
+      "geometry": "rect",
+      "text": "疾患別一覧",
+      "textPreview": "疾患別一覧",
+      "resolvedFontSize": 31,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 31,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "疾患別一覧"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "疾患別一覧",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "疾患別一覧",
+              "fontSize": 31,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wzudgret",
+      "id": "10",
+      "name": "section-line",
+      "bbox": [
+        72,
+        410,
+        1443,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x0ne9wve",
+      "id": "11",
+      "name": "entry-一",
+      "bbox": [
+        72,
+        438,
+        700,
+        300
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/axcvehwn",
+      "id": "12",
+      "name": "no-一",
+      "bbox": [
+        92,
+        450,
+        66,
+        52
+      ],
+      "geometry": "rect",
+      "text": "一",
+      "textPreview": "一",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 25,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "一"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "一",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "一",
+              "fontSize": 25,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bylw7md8",
+      "id": "13",
+      "name": "nr-一",
+      "bbox": [
+        164,
+        463,
+        2,
+        250
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ovudcrex",
+      "id": "14",
+      "name": "title-一",
+      "bbox": [
+        188,
+        454,
+        558,
+        48
+      ],
+      "geometry": "rect",
+      "text": "心停止・心拍再開後",
+      "textPreview": "心停止・心拍再開後",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 27,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "心停止・心拍再開後"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "心停止・心拍再開後",
+          "resolvedTextStyle": {
+            "fontSize": 27,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "心停止・心拍再開後",
+              "fontSize": 27,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9w3e5cvi",
+      "id": "15",
+      "name": "criteria-一",
+      "bbox": [
+        188,
+        504,
+        558,
+        58
+      ],
+      "geometry": "rect",
+      "text": "直腸温36℃以下を24時間以上維持",
+      "textPreview": "直腸温36℃以下を24時間以上維持",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "直腸温36℃以下を24時間以上維持"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "直腸温36℃以下を24時間以上維持",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "直腸温36℃以下を24時間以上維持",
+              "fontSize": 19,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mtcvahwr",
+      "id": "16",
+      "name": "proc-一",
+      "bbox": [
+        188,
+        575,
+        190,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EEF1",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nulw3mdc",
+      "id": "17",
+      "name": "procc-一",
+      "bbox": [
+        202,
+        578,
+        160,
+        30
+      ],
+      "geometry": "rect",
+      "text": "L008-2",
+      "textPreview": "L008-2",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-2",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2",
+              "fontSize": 19,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0rad87el",
+      "id": "18",
+      "name": "procp-一",
+      "bbox": [
+        202,
+        606,
+        160,
+        36
+      ],
+      "geometry": "rect",
+      "text": "12,200点／日\n最大3日",
+      "textPreview": "12,200点／日 | 最大3日",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "12,200点／日"
+          },
+          {
+            "index": 2,
+            "text": "最大3日"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "12,200点／日",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "12,200点／日",
+              "fontSize": 17,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "最大3日",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "最大3日",
+              "fontSize": 17,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1sju1cf6",
+      "id": "19",
+      "name": "dev-一",
+      "bbox": [
+        392,
+        575,
+        354,
+        32
+      ],
+      "geometry": "rect",
+      "fillColor": "#E8EFEA",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcb2p43y",
+      "id": "20",
+      "name": "devt-一",
+      "bbox": [
+        404,
+        575,
+        330,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ICY／Arctic Sun／Medi-Therm",
+      "textPreview": "ICY／Arctic Sun／Medi-Therm",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ICY／Arctic Sun／Medi-Therm"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ICY／Arctic Sun／Medi-Therm",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ICY／Arctic Sun／Medi-Therm",
+              "fontSize": 16,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gbilgz2d",
+      "id": "21",
+      "name": "mat-一",
+      "bbox": [
+        392,
+        613,
+        354,
+        32
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5EADF",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/va9knuls",
+      "id": "22",
+      "name": "matt-一",
+      "bbox": [
+        404,
+        613,
+        330,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ICY 81,100円｜体表面：個別償還なし",
+      "textPreview": "ICY 81,100円｜体表面：個別償還なし",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ICY 81,100円｜体表面：個別償還なし"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ICY 81,100円｜体表面：個別償還なし",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ICY 81,100円｜体表面：個別償還なし",
+              "fontSize": 15,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u90jepk7",
+      "id": "23",
+      "name": "entry-二",
+      "bbox": [
+        815,
+        438,
+        700,
+        300
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t8r2l43m",
+      "id": "24",
+      "name": "no-二",
+      "bbox": [
+        835,
+        450,
+        66,
+        52
+      ],
+      "geometry": "rect",
+      "text": "二",
+      "textPreview": "二",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 25,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "二"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "二",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "二",
+              "fontSize": 25,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87i1cz21",
+      "id": "25",
+      "name": "nr-二",
+      "bbox": [
+        907,
+        463,
+        2,
+        250
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7m9kjulw",
+      "id": "26",
+      "name": "title-二",
+      "bbox": [
+        931,
+        454,
+        558,
+        48
+      ],
+      "geometry": "rect",
+      "text": "重症頭部外傷（体温維持）",
+      "textPreview": "重症頭部外傷（体温維持）",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 27,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "重症頭部外傷（体温維持）"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "重症頭部外傷（体温維持）",
+          "resolvedTextStyle": {
+            "fontSize": 27,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "重症頭部外傷（体温維持）",
+              "fontSize": 27,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6l0japkb",
+      "id": "27",
+      "name": "criteria-二",
+      "bbox": [
+        931,
+        504,
+        558,
+        58
+      ],
+      "geometry": "rect",
+      "text": "GCS 8以下／脳浮腫または頭蓋内血腫",
+      "textPreview": "GCS 8以下／脳浮腫または頭蓋内血腫",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#A9272E",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "GCS 8以下／脳浮腫または頭蓋内血腫"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "GCS 8以下／脳浮腫または頭蓋内血腫",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#A9272E",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "GCS 8以下／脳浮腫または頭蓋内血腫",
+              "fontSize": 19,
+              "color": "#A9272E",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d4v2xo36",
+      "id": "28",
+      "name": "icp",
+      "bbox": [
+        931,
+        566,
+        558,
+        44
+      ],
+      "geometry": "rect",
+      "fillColor": "#A9272E",
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c3mloj2l",
+      "id": "29",
+      "name": "icpt",
+      "bbox": [
+        941,
+        566,
+        538,
+        44
+      ],
+      "geometry": "rect",
+      "text": "ICP monitoring 必須",
+      "textPreview": "ICP monitoring 必須",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ICP monitoring 必須"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ICP monitoring 必須",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ICP monitoring 必須",
+              "fontSize": 21,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/apwzil03",
+      "id": "30",
+      "name": "proc-二",
+      "bbox": [
+        931,
+        623,
+        190,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EEF1",
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq50bq1o",
+      "id": "31",
+      "name": "procc-二",
+      "bbox": [
+        945,
+        626,
+        160,
+        30
+      ],
+      "geometry": "rect",
+      "text": "L008-2",
+      "textPreview": "L008-2",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-2",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2",
+              "fontSize": 19,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wrehkvit",
+      "id": "32",
+      "name": "procp-二",
+      "bbox": [
+        945,
+        654,
+        160,
+        36
+      ],
+      "geometry": "rect",
+      "text": "12,200点／日\n最大3日",
+      "textPreview": "12,200点／日 | 最大3日",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "12,200点／日"
+          },
+          {
+            "index": 2,
+            "text": "最大3日"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "12,200点／日",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "12,200点／日",
+              "fontSize": 17,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "最大3日",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "最大3日",
+              "fontSize": 17,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs7id0je",
+      "id": "33",
+      "name": "dev-二",
+      "bbox": [
+        1135,
+        623,
+        354,
+        32
+      ],
+      "geometry": "rect",
+      "fillColor": "#E8EFEA",
+      "lineWidth": 0
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mlwze10r",
+      "id": "34",
+      "name": "devt-二",
+      "bbox": [
+        1147,
+        623,
+        330,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ICY／COOL LINE／Arctic Sun／Medi-Therm",
+      "textPreview": "ICY／COOL LINE／Arctic Sun／Medi-Therm",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ICY／COOL LINE／Arctic"
+          },
+          {
+            "index": 2,
+            "text": "Sun／Medi-Therm"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ICY／COOL LINE／Arctic Sun／Medi-Therm",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ICY／COOL LINE／Arctic Sun／Medi-Therm",
+              "fontSize": 16,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nm5g761c",
+      "id": "35",
+      "name": "mat-二",
+      "bbox": [
+        1135,
+        661,
+        354,
+        32
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5EADF",
+      "lineWidth": 0
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/onehgbix",
+      "id": "36",
+      "name": "matt-二",
+      "bbox": [
+        1147,
+        661,
+        330,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ICY 81,100円｜COOL LINE 77,400円",
+      "textPreview": "ICY 81,100円｜COOL LINE 77,400円",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ICY 81,100円｜COOL LINE 77,400円"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ICY 81,100円｜COOL LINE 77,400円",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ICY 81,100円｜COOL LINE 77,400円",
+              "fontSize": 15,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9oni9gji",
+      "id": "37",
+      "name": "entry-三",
+      "bbox": [
+        72,
+        770,
+        455,
+        320
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6hgzq50b",
+      "id": "38",
+      "name": "no-三",
+      "bbox": [
+        92,
+        782,
+        66,
+        52
+      ],
+      "geometry": "rect",
+      "text": "三",
+      "textPreview": "三",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 25,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "三"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "三",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "三",
+              "fontSize": 25,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7ip0ja1g",
+      "id": "39",
+      "name": "nr-三",
+      "bbox": [
+        164,
+        795,
+        2,
+        270
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5wf25w",
+      "id": "40",
+      "name": "title-三",
+      "bbox": [
+        188,
+        786,
+        313,
+        48
+      ],
+      "geometry": "rect",
+      "text": "SAH／頭部外傷の発熱管理",
+      "textPreview": "SAH／頭部外傷の発熱管理",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 27,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SAH／頭部外傷の発熱"
+          },
+          {
+            "index": 2,
+            "text": "管理"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SAH／頭部外傷の発熱管理",
+          "resolvedTextStyle": {
+            "fontSize": 27,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SAH／頭部外傷の発熱管理",
+              "fontSize": 27,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q9wvmx4b",
+      "id": "41",
+      "name": "criteria-三",
+      "bbox": [
+        188,
+        836,
+        313,
+        58
+      ],
+      "geometry": "rect",
+      "text": "急性重症脳障害を伴う発熱",
+      "textPreview": "急性重症脳障害を伴う発熱",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "急性重症脳障害を伴う発熱"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "急性重症脳障害を伴う発熱",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "急性重症脳障害を伴う発熱",
+              "fontSize": 19,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcnehcn2",
+      "id": "42",
+      "name": "proc-三",
+      "bbox": [
+        188,
+        907,
+        313,
+        58
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EEF1",
+      "lineWidth": 0
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sbedo7mh",
+      "id": "43",
+      "name": "procc-三",
+      "bbox": [
+        202,
+        909,
+        120,
+        28
+      ],
+      "geometry": "rect",
+      "text": "L008-3①",
+      "textPreview": "L008-3①",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-3①"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-3①",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-3①",
+              "fontSize": 18,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/365wb250",
+      "id": "44",
+      "name": "procp-三",
+      "bbox": [
+        322,
+        909,
+        169,
+        54
+      ],
+      "geometry": "rect",
+      "text": "5,000点／一連",
+      "textPreview": "5,000点／一連",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "5,000点／一連"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "5,000点／一連",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "5,000点／一連",
+              "fontSize": 16,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5cvix4f",
+      "id": "45",
+      "name": "dev-三",
+      "bbox": [
+        188,
+        973,
+        313,
+        38
+      ],
+      "geometry": "rect",
+      "fillColor": "#E8EFEA",
+      "lineWidth": 0
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58nedcn6",
+      "id": "46",
+      "name": "devt-三",
+      "bbox": [
+        202,
+        973,
+        285,
+        38
+      ],
+      "geometry": "rect",
+      "text": "COOL LINE",
+      "textPreview": "COOL LINE",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "COOL LINE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "COOL LINE",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "COOL LINE",
+              "fontSize": 15,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/47edk7ml",
+      "id": "47",
+      "name": "mat-三",
+      "bbox": [
+        188,
+        1019,
+        313,
+        48
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5EADF",
+      "lineWidth": 0
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n2pwnml4",
+      "id": "48",
+      "name": "matt-三",
+      "bbox": [
+        202,
+        1019,
+        285,
+        48
+      ],
+      "geometry": "rect",
+      "text": "77,400円",
+      "textPreview": "77,400円",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "77,400円"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "77,400円",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "77,400円",
+              "fontSize": 14,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 49,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/21gvuh4j",
+      "id": "49",
+      "name": "entry-四",
+      "bbox": [
+        566,
+        770,
+        455,
+        320
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 50,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/knatoj21",
+      "id": "50",
+      "name": "no-四",
+      "bbox": [
+        586,
+        782,
+        66,
+        52
+      ],
+      "geometry": "rect",
+      "text": "四",
+      "textPreview": "四",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 25,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "四"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "四",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "四",
+              "fontSize": 25,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 51,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lojaho3m",
+      "id": "51",
+      "name": "nr-四",
+      "bbox": [
+        658,
+        795,
+        2,
+        270
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 52,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yl8bmtkb",
+      "id": "52",
+      "name": "title-四",
+      "bbox": [
+        682,
+        786,
+        313,
+        48
+      ],
+      "geometry": "rect",
+      "text": "重症熱中症",
+      "textPreview": "重症熱中症",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 27,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "重症熱中症"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "重症熱中症",
+          "resolvedTextStyle": {
+            "fontSize": 27,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "重症熱中症",
+              "fontSize": 27,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 53,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zmhsfelg",
+      "id": "53",
+      "name": "criteria-四",
+      "bbox": [
+        682,
+        836,
+        313,
+        58
+      ],
+      "geometry": "rect",
+      "text": "深部体温40℃以上\nかつ GCS 8以下",
+      "textPreview": "深部体温40℃以上 | かつ GCS 8以下",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "深部体温40℃以上"
+          },
+          {
+            "index": 2,
+            "text": "かつ GCS 8以下"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "深部体温40℃以上",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "深部体温40℃以上",
+              "fontSize": 19,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "かつ GCS 8以下",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "かつ GCS 8以下",
+              "fontSize": 19,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 54,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8bats32d",
+      "id": "54",
+      "name": "proc-四",
+      "bbox": [
+        682,
+        907,
+        313,
+        58
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EEF1",
+      "lineWidth": 0
+    },
+    {
+      "order": 55,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cjal83y",
+      "id": "55",
+      "name": "procc-四",
+      "bbox": [
+        696,
+        909,
+        120,
+        28
+      ],
+      "geometry": "rect",
+      "text": "L008-3",
+      "textPreview": "L008-3",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-3",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-3",
+              "fontSize": 18,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 56,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mpsbqtk7",
+      "id": "56",
+      "name": "procp-四",
+      "bbox": [
+        816,
+        909,
+        169,
+        54
+      ],
+      "geometry": "rect",
+      "text": "①5,000点\n②11,000点",
+      "textPreview": "①5,000点 | ②11,000点",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "①5,000点"
+          },
+          {
+            "index": 2,
+            "text": "②11,000点"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "①5,000点",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "①5,000点",
+              "fontSize": 16,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "②11,000点",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "②11,000点",
+              "fontSize": 16,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 57,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7q1sjyls",
+      "id": "57",
+      "name": "dev-四",
+      "bbox": [
+        682,
+        973,
+        313,
+        38
+      ],
+      "geometry": "rect",
+      "fillColor": "#E8EFEA",
+      "lineWidth": 0
+    },
+    {
+      "order": 58,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wfutw329",
+      "id": "58",
+      "name": "devt-四",
+      "bbox": [
+        696,
+        973,
+        285,
+        38
+      ],
+      "geometry": "rect",
+      "text": "①COOL LINE\n②Arctic Sun／Medi-Therm",
+      "textPreview": "①COOL LINE | ②Arctic Sun／Medi-Therm",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "①COOL LINE"
+          },
+          {
+            "index": 2,
+            "text": "②Arctic Sun／Medi-Therm"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "①COOL LINE",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "①COOL LINE",
+              "fontSize": 15,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "②Arctic Sun／Medi-Therm",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "②Arctic Sun／Medi-Therm",
+              "fontSize": 15,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 59,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hg3up83u",
+      "id": "59",
+      "name": "mat-四",
+      "bbox": [
+        682,
+        1019,
+        313,
+        48
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5EADF",
+      "lineWidth": 0
+    },
+    {
+      "order": 60,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pwza98by",
+      "id": "60",
+      "name": "matt-四",
+      "bbox": [
+        696,
+        1019,
+        285,
+        48
+      ],
+      "geometry": "rect",
+      "text": "COOL LINE 77,400円\n体表面：個別償還なし",
+      "textPreview": "COOL LINE 77,400円 | 体表面：個別償還なし",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "COOL LINE 77,400円"
+          },
+          {
+            "index": 2,
+            "text": "体表面：個別償還なし"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "COOL LINE 77,400円",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "COOL LINE 77,400円",
+              "fontSize": 14,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "体表面：個別償還なし",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "体表面：個別償還なし",
+              "fontSize": 14,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 61,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vqt03ud",
+      "id": "61",
+      "name": "entry-五",
+      "bbox": [
+        1060,
+        770,
+        455,
+        320
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 62,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3ahs7yds",
+      "id": "62",
+      "name": "no-五",
+      "bbox": [
+        1080,
+        782,
+        66,
+        52
+      ],
+      "geometry": "rect",
+      "text": "五",
+      "textPreview": "五",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 25,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "五"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "五",
+          "resolvedTextStyle": {
+            "fontSize": 25,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "五",
+              "fontSize": 25,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 63,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i9obytcn",
+      "id": "63",
+      "name": "nr-五",
+      "bbox": [
+        1152,
+        795,
+        2,
+        270
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 64,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d0zad8ba",
+      "id": "64",
+      "name": "title-五",
+      "bbox": [
+        1176,
+        786,
+        313,
+        48
+      ],
+      "geometry": "rect",
+      "text": "偶発性低体温症",
+      "textPreview": "偶発性低体温症",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 27,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "偶発性低体温症"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "偶発性低体温症",
+          "resolvedTextStyle": {
+            "fontSize": 27,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "偶発性低体温症",
+              "fontSize": 27,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 65,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/czqt4nup",
+      "id": "65",
+      "name": "criteria-五",
+      "bbox": [
+        1176,
+        836,
+        313,
+        58
+      ],
+      "geometry": "rect",
+      "text": "深部体温32℃以下",
+      "textPreview": "深部体温32℃以下",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "深部体温32℃以下"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "深部体温32℃以下",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "深部体温32℃以下",
+              "fontSize": 19,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 66,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ryhsbit4",
+      "id": "66",
+      "name": "proc-五",
+      "bbox": [
+        1176,
+        907,
+        313,
+        58
+      ],
+      "geometry": "rect",
+      "fillColor": "#E7EEF1",
+      "lineWidth": 0
+    },
+    {
+      "order": 67,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qx8b2dcj",
+      "id": "67",
+      "name": "procc-五",
+      "bbox": [
+        1190,
+        909,
+        120,
+        28
+      ],
+      "geometry": "rect",
+      "text": "L008-3",
+      "textPreview": "L008-3",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-3"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-3",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-3",
+              "fontSize": 18,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 68,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t4fa1ovq",
+      "id": "68",
+      "name": "procp-五",
+      "bbox": [
+        1310,
+        909,
+        169,
+        54
+      ],
+      "geometry": "rect",
+      "text": "①5,000点\n②11,000点",
+      "textPreview": "①5,000点 | ②11,000点",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#2B637F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "①5,000点"
+          },
+          {
+            "index": 2,
+            "text": "②11,000点"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "①5,000点",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "①5,000点",
+              "fontSize": 16,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "②11,000点",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#2B637F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "②11,000点",
+              "fontSize": 16,
+              "color": "#2B637F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 69,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8369sju5",
+      "id": "69",
+      "name": "dev-五",
+      "bbox": [
+        1176,
+        973,
+        313,
+        38
+      ],
+      "geometry": "rect",
+      "fillColor": "#E8EFEA",
+      "lineWidth": 0
+    },
+    {
+      "order": 70,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxkzmlor",
+      "id": "70",
+      "name": "devt-五",
+      "bbox": [
+        1190,
+        973,
+        285,
+        38
+      ],
+      "geometry": "rect",
+      "text": "①血管内\n②Arctic Sun／Medi-Therm",
+      "textPreview": "①血管内 | ②Arctic Sun／Medi-Therm",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "①血管内"
+          },
+          {
+            "index": 2,
+            "text": "②Arctic Sun／Medi-Therm"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "①血管内",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "①血管内",
+              "fontSize": 15,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "②Arctic Sun／Medi-Therm",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "②Arctic Sun／Medi-Therm",
+              "fontSize": 15,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 71,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zytgfq5c",
+      "id": "71",
+      "name": "mat-五",
+      "bbox": [
+        1176,
+        1019,
+        313,
+        48
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5EADF",
+      "lineWidth": 0
+    },
+    {
+      "order": 72,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kz2hov6x",
+      "id": "72",
+      "name": "matt-五",
+      "bbox": [
+        1190,
+        1019,
+        285,
+        48
+      ],
+      "geometry": "rect",
+      "text": "血管内：要確認\n体表面：個別償還なし",
+      "textPreview": "血管内：要確認 | 体表面：個別償還なし",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "血管内：要確認"
+          },
+          {
+            "index": 2,
+            "text": "体表面：個別償還なし"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "血管内：要確認",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "血管内：要確認",
+              "fontSize": 14,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "体表面：個別償還なし",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "体表面：個別償還なし",
+              "fontSize": 14,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 73,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/l0byh0ni",
+      "id": "73",
+      "name": "split",
+      "bbox": [
+        72,
+        1130,
+        1443,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 74,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m1kzq5o3",
+      "id": "74",
+      "name": "devhead",
+      "bbox": [
+        72,
+        1150,
+        500,
+        50
+      ],
+      "geometry": "rect",
+      "text": "院内採用物品",
+      "textPreview": "院内採用物品",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "院内採用物品"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "院内採用物品",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "院内採用物品",
+              "fontSize": 30,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 75,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/72tgja5o",
+      "id": "75",
+      "name": "devnote",
+      "bbox": [
+        1160,
+        1155,
+        355,
+        40
+      ],
+      "geometry": "rect",
+      "text": "DEVICE REFERENCE",
+      "textPreview": "DEVICE REFERENCE",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 17,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "DEVICE REFERENCE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "DEVICE REFERENCE",
+          "resolvedTextStyle": {
+            "fontSize": 17,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "DEVICE REFERENCE",
+              "fontSize": 17,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 76,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/832hsf6t",
+      "id": "76",
+      "name": "th-0",
+      "bbox": [
+        72,
+        1215,
+        320,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 77,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94bylkne",
+      "id": "77",
+      "name": "tht-0",
+      "bbox": [
+        82,
+        1215,
+        300,
+        46
+      ],
+      "geometry": "rect",
+      "text": "デバイス",
+      "textPreview": "デバイス",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "デバイス"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "デバイス",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "デバイス",
+              "fontSize": 18,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 78,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/25gfe1oj",
+      "id": "78",
+      "name": "th-1",
+      "bbox": [
+        392,
+        1215,
+        380,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 79,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n69g76p4",
+      "id": "79",
+      "name": "tht-1",
+      "bbox": [
+        402,
+        1215,
+        360,
+        46
+      ],
+      "geometry": "rect",
+      "text": "方式／使用",
+      "textPreview": "方式／使用",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "方式／使用"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "方式／使用",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "方式／使用",
+              "fontSize": 18,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 80,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rqh0zq5w",
+      "id": "80",
+      "name": "th-2",
+      "bbox": [
+        772,
+        1215,
+        330,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 81,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6p8z6l4b",
+      "id": "81",
+      "name": "tht-2",
+      "bbox": [
+        782,
+        1215,
+        310,
+        46
+      ],
+      "geometry": "rect",
+      "text": "材料償還",
+      "textPreview": "材料償還",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "材料償還"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "材料償還",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "材料償還",
+              "fontSize": 18,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 82,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tszi10n2",
+      "id": "82",
+      "name": "th-3",
+      "bbox": [
+        1102,
+        1215,
+        413,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 83,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/srqh8vmh",
+      "id": "83",
+      "name": "tht-3",
+      "bbox": [
+        1112,
+        1215,
+        393,
+        46
+      ],
+      "geometry": "rect",
+      "text": "関連する処置料",
+      "textPreview": "関連する処置料",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "関連する処置料"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "関連する処置料",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "関連する処置料",
+              "fontSize": 18,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 84,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fu103a5s",
+      "id": "84",
+      "name": "td-0-0",
+      "bbox": [
+        72,
+        1261,
+        320,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 85,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/et8za547",
+      "id": "85",
+      "name": "tdt-0-0",
+      "bbox": [
+        84,
+        1263,
+        296,
+        66
+      ],
+      "geometry": "rect",
+      "text": "ICY",
+      "textPreview": "ICY",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ICY"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ICY",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ICY",
+              "fontSize": 18,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 86,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gji5kny",
+      "id": "86",
+      "name": "td-0-1",
+      "bbox": [
+        392,
+        1261,
+        380,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 87,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gva1cfmd",
+      "id": "87",
+      "name": "tdt-0-1",
+      "bbox": [
+        404,
+        1263,
+        356,
+        66
+      ],
+      "geometry": "rect",
+      "text": "血管内／4日",
+      "textPreview": "血管内／4日",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "血管内／4日"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "血管内／4日",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "血管内／4日",
+              "fontSize": 18,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 88,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vyx0r65o",
+      "id": "88",
+      "name": "td-0-2",
+      "bbox": [
+        772,
+        1261,
+        330,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 89,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxozy143",
+      "id": "89",
+      "name": "tdt-0-2",
+      "bbox": [
+        784,
+        1263,
+        306,
+        66
+      ],
+      "geometry": "rect",
+      "text": "81,100円",
+      "textPreview": "81,100円",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "81,100円"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "81,100円",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "81,100円",
+              "fontSize": 18,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 90,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0r25cnyp",
+      "id": "90",
+      "name": "td-0-3",
+      "bbox": [
+        1102,
+        1261,
+        413,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 91,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lsb6lsza",
+      "id": "91",
+      "name": "tdt-0-3",
+      "bbox": [
+        1114,
+        1263,
+        389,
+        66
+      ],
+      "geometry": "rect",
+      "text": "L008-2",
+      "textPreview": "L008-2",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-2"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-2",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2",
+              "fontSize": 18,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 92,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yp0nadgj",
+      "id": "92",
+      "name": "td-1-0",
+      "bbox": [
+        72,
+        1331,
+        320,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 93,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zqtojih4",
+      "id": "93",
+      "name": "tdt-1-0",
+      "bbox": [
+        84,
+        1333,
+        296,
+        66
+      ],
+      "geometry": "rect",
+      "text": "COOL LINE",
+      "textPreview": "COOL LINE",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "COOL LINE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "COOL LINE",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "COOL LINE",
+              "fontSize": 18,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 94,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cni583yt",
+      "id": "94",
+      "name": "td-1-1",
+      "bbox": [
+        392,
+        1331,
+        380,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 95,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dor6h8zy",
+      "id": "95",
+      "name": "tdt-1-1",
+      "bbox": [
+        404,
+        1333,
+        356,
+        66
+      ],
+      "geometry": "rect",
+      "text": "血管内／7日",
+      "textPreview": "血管内／7日",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "血管内／7日"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "血管内／7日",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "血管内／7日",
+              "fontSize": 18,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 96,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ql0n6tgn",
+      "id": "96",
+      "name": "td-1-2",
+      "bbox": [
+        772,
+        1331,
+        330,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 97,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bm9ofyh8",
+      "id": "97",
+      "name": "tdt-1-2",
+      "bbox": [
+        784,
+        1333,
+        306,
+        66
+      ],
+      "geometry": "rect",
+      "text": "77,400円",
+      "textPreview": "77,400円",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "77,400円"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "77,400円",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "77,400円",
+              "fontSize": 18,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 98,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wjmpk7yx",
+      "id": "98",
+      "name": "td-1-3",
+      "bbox": [
+        1102,
+        1331,
+        413,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 99,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xkv6tczi",
+      "id": "99",
+      "name": "tdt-1-3",
+      "bbox": [
+        1114,
+        1333,
+        389,
+        66
+      ],
+      "geometry": "rect",
+      "text": "L008-3①\nL008-2は治療要件で判断",
+      "textPreview": "L008-3① | L008-2は治療要件で判断",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-3①"
+          },
+          {
+            "index": 2,
+            "text": "L008-2は治療要件で判断"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-3①",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-3①",
+              "fontSize": 16,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "L008-2は治療要件で判断",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2は治療要件で判断",
+              "fontSize": 16,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 100,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e9s7e10j",
+      "id": "100",
+      "name": "td-2-0",
+      "bbox": [
+        72,
+        1401,
+        320,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 101,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zal8nmh4",
+      "id": "101",
+      "name": "tdt-2-0",
+      "bbox": [
+        84,
+        1403,
+        296,
+        66
+      ],
+      "geometry": "rect",
+      "text": "Arctic Sun",
+      "textPreview": "Arctic Sun",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Arctic Sun"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Arctic Sun",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Arctic Sun",
+              "fontSize": 18,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 102,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0bupgrip",
+      "id": "102",
+      "name": "td-2-1",
+      "bbox": [
+        392,
+        1401,
+        380,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 103,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1c3qpwza",
+      "id": "103",
+      "name": "tdt-2-1",
+      "bbox": [
+        404,
+        1403,
+        356,
+        66
+      ],
+      "geometry": "rect",
+      "text": "体表面／単回使用",
+      "textPreview": "体表面／単回使用",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "体表面／単回使用"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "体表面／単回使用",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "体表面／単回使用",
+              "fontSize": 18,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 104,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qls7ah0n",
+      "id": "104",
+      "name": "td-2-2",
+      "bbox": [
+        772,
+        1401,
+        330,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 105,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rm1ojmh8",
+      "id": "105",
+      "name": "tdt-2-2",
+      "bbox": [
+        784,
+        1403,
+        306,
+        66
+      ],
+      "geometry": "rect",
+      "text": "個別材料償還なし",
+      "textPreview": "個別材料償還なし",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "個別材料償還なし"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "個別材料償還なし",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "個別材料償還なし",
+              "fontSize": 18,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 106,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/c7apcrit",
+      "id": "106",
+      "name": "td-2-3",
+      "bbox": [
+        1102,
+        1401,
+        413,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#ECE8DF",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 107,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8j6lwzy",
+      "id": "107",
+      "name": "tdt-2-3",
+      "bbox": [
+        1114,
+        1403,
+        389,
+        66
+      ],
+      "geometry": "rect",
+      "text": "L008-2／L008-3②",
+      "textPreview": "L008-2／L008-3②",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-2／L008-3②"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-2／L008-3②",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2／L008-3②",
+              "fontSize": 18,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 108,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2h876h0b",
+      "id": "108",
+      "name": "td-3-0",
+      "bbox": [
+        72,
+        1471,
+        320,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 109,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3i1of2hw",
+      "id": "109",
+      "name": "tdt-3-0",
+      "bbox": [
+        84,
+        1473,
+        296,
+        66
+      ],
+      "geometry": "rect",
+      "text": "Medi-Therm",
+      "textPreview": "Medi-Therm",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#3D7457",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Medi-Therm"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Medi-Therm",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#3D7457",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Medi-Therm",
+              "fontSize": 18,
+              "color": "#3D7457",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 110,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lc7alkje",
+      "id": "110",
+      "name": "td-3-1",
+      "bbox": [
+        392,
+        1471,
+        380,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 111,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kby9cf2t",
+      "id": "111",
+      "name": "tdt-3-1",
+      "bbox": [
+        404,
+        1473,
+        356,
+        66
+      ],
+      "geometry": "rect",
+      "text": "体表面／再使用",
+      "textPreview": "体表面／再使用",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "体表面／再使用"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "体表面／再使用",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "体表面／再使用",
+              "fontSize": 18,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 112,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/japsja1o",
+      "id": "112",
+      "name": "td-3-2",
+      "bbox": [
+        772,
+        1471,
+        330,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 113,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y9gra5k3",
+      "id": "113",
+      "name": "tdt-3-2",
+      "bbox": [
+        784,
+        1473,
+        306,
+        66
+      ],
+      "geometry": "rect",
+      "text": "個別材料償還なし",
+      "textPreview": "個別材料償還なし",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#B8632F",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "個別材料償還なし"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "個別材料償還なし",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#B8632F",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "個別材料償還なし",
+              "fontSize": 18,
+              "color": "#B8632F",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 114,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x8nah0ji",
+      "id": "114",
+      "name": "td-3-3",
+      "bbox": [
+        1102,
+        1471,
+        413,
+        70
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#AAB5AE",
+      "lineWidth": 1
+    },
+    {
+      "order": 115,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/w7e98v2x",
+      "id": "115",
+      "name": "tdt-3-3",
+      "bbox": [
+        1114,
+        1473,
+        389,
+        66
+      ],
+      "geometry": "rect",
+      "text": "L008-2／L008-3②",
+      "textPreview": "L008-2／L008-3②",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-2／L008-3②"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-2／L008-3②",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#1C292C",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2／L008-3②",
+              "fontSize": 18,
+              "color": "#1C292C",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 116,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b65sfq1c",
+      "id": "116",
+      "name": "keyhead",
+      "bbox": [
+        72,
+        1580,
+        500,
+        50
+      ],
+      "geometry": "rect",
+      "text": "Clinical notes",
+      "textPreview": "Clinical notes",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Clinical notes"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Clinical notes",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Clinical notes",
+              "fontSize": 30,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 117,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a5wr6lkr",
+      "id": "117",
+      "name": "keyline",
+      "bbox": [
+        72,
+        1636,
+        1055,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#183B3B",
+      "lineWidth": 0
+    },
+    {
+      "order": 118,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94nad0j6",
+      "id": "118",
+      "name": "nn-0",
+      "bbox": [
+        72,
+        1660,
+        60,
+        52
+      ],
+      "geometry": "rect",
+      "text": "01",
+      "textPreview": "01",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "01"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "01",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "01",
+              "fontSize": 18,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 119,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o3e94v21",
+      "id": "119",
+      "name": "nl-0",
+      "bbox": [
+        144,
+        1670,
+        2,
+        32
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 120,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0nitkvah",
+      "id": "120",
+      "name": "nt-0",
+      "bbox": [
+        170,
+        1660,
+        920,
+        52
+      ],
+      "geometry": "rect",
+      "text": "L008-2はデバイスを問わない処置料。患者・治療条件で判断",
+      "textPreview": "L008-2はデバイスを問わない処置料。患者・治療条件で判断",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "L008-2はデバイスを問わない処置料。患者・治療条件で判断"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "L008-2はデバイスを問わない処置料。患者・治療条件で判断",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#1C292C",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "L008-2はデバイスを問わない処置料。患者・治療条件で判断",
+              "fontSize": 20,
+              "color": "#1C292C",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 121,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1orat0r2",
+      "id": "121",
+      "name": "nn-1",
+      "bbox": [
+        72,
+        1736,
+        60,
+        52
+      ],
+      "geometry": "rect",
+      "text": "02",
+      "textPreview": "02",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "02"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "02",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "02",
+              "fontSize": 18,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 122,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/elgrilsr",
+      "id": "122",
+      "name": "nl-1",
+      "bbox": [
+        144,
+        1746,
+        2,
+        32
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 123,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fm9srq9c",
+      "id": "123",
+      "name": "nt-1",
+      "bbox": [
+        170,
+        1736,
+        920,
+        52
+      ],
+      "geometry": "rect",
+      "text": "診療報酬（処置料）と材料償還は別判定",
+      "textPreview": "診療報酬（処置料）と材料償還は別判定",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "診療報酬（処置料）と材料償還は別判定"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "診療報酬（処置料）と材料償還は別判定",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#1C292C",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "診療報酬（処置料）と材料償還は別判定",
+              "fontSize": 20,
+              "color": "#1C292C",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 124,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sjy9gbal",
+      "id": "124",
+      "name": "nn-2",
+      "bbox": [
+        72,
+        1812,
+        60,
+        52
+      ],
+      "geometry": "rect",
+      "text": "03",
+      "textPreview": "03",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "03"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "03",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#6D8172",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "03",
+              "fontSize": 18,
+              "color": "#6D8172",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 125,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dk7apgr6",
+      "id": "125",
+      "name": "nl-2",
+      "bbox": [
+        144,
+        1822,
+        2,
+        32
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 126,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qhgrelsf",
+      "id": "126",
+      "name": "nt-2",
+      "bbox": [
+        170,
+        1812,
+        920,
+        52
+      ],
+      "geometry": "rect",
+      "text": "COOL LINE＋L008-2：算定実績あり／厚労省正式見解待ち",
+      "textPreview": "COOL LINE＋L008-2：算定実績あり／厚労省正式見解待ち",
+      "resolvedFontSize": 20,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 20,
+        "typeface": "+mn-lt",
+        "color": "#A9272E",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "COOL LINE＋L008-2：算定実績あり／厚労省正式見解待ち"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "COOL LINE＋L008-2：算定実績あり／厚労省正式見解待ち",
+          "resolvedTextStyle": {
+            "fontSize": 20,
+            "color": "#A9272E",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "COOL LINE＋L008-2：算定実績あり／厚労省正式見解待ち",
+              "fontSize": 20,
+              "color": "#A9272E",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 127,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ripsnq90",
+      "id": "127",
+      "name": "warn",
+      "bbox": [
+        72,
+        1900,
+        1055,
+        104
+      ],
+      "geometry": "rect",
+      "fillColor": "#F7E7E5",
+      "lineColor": "#A9272E",
+      "lineWidth": 1
+    },
+    {
+      "order": 128,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cf2tsfap",
+      "id": "128",
+      "name": "warns",
+      "bbox": [
+        96,
+        1912,
+        300,
+        28
+      ],
+      "geometry": "rect",
+      "text": "重症頭部外傷",
+      "textPreview": "重症頭部外傷",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#A9272E",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "重症頭部外傷"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "重症頭部外傷",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#A9272E",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "重症頭部外傷",
+              "fontSize": 18,
+              "color": "#A9272E",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 129,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xgba1kra",
+      "id": "129",
+      "name": "warnb",
+      "bbox": [
+        96,
+        1940,
+        980,
+        48
+      ],
+      "geometry": "rect",
+      "text": "ICP monitoring 必須",
+      "textPreview": "ICP monitoring 必須",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 30,
+        "typeface": "+mn-lt",
+        "color": "#A9272E",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ICP monitoring 必須"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ICP monitoring 必須",
+          "resolvedTextStyle": {
+            "fontSize": 30,
+            "color": "#A9272E",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "ICP monitoring 必須",
+              "fontSize": 30,
+              "color": "#A9272E",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 130,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mx47ixo",
+      "id": "130",
+      "name": "qr",
+      "bbox": [
+        1260,
+        1655,
+        189,
+        189
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBF9F4",
+      "lineColor": "#183B3B",
+      "lineWidth": 2
+    },
+    {
+      "order": 131,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6lo3edg3",
+      "id": "131",
+      "name": "qrt",
+      "bbox": [
+        1272,
+        1697,
+        165,
+        100
+      ],
+      "geometry": "rect",
+      "text": "TC Device Navigator\nQRコード貼付欄\n約5 cm × 5 cm",
+      "textPreview": "TC Device Navigator | QRコード貼付欄 | 約5 cm × 5 cm",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 18,
+        "typeface": "+mn-lt",
+        "color": "#183B3B",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 4,
+        "lines": [
+          {
+            "index": 1,
+            "text": "TC Device"
+          },
+          {
+            "index": 2,
+            "text": "Navigator"
+          },
+          {
+            "index": 3,
+            "text": "QRコード貼付欄"
+          },
+          {
+            "index": 4,
+            "text": "約5 cm × 5 cm"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "TC Device Navigator",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "TC Device Navigator",
+              "fontSize": 18,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "QRコード貼付欄",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "QRコード貼付欄",
+              "fontSize": 18,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 3,
+          "text": "約5 cm × 5 cm",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "color": "#183B3B",
+            "bold": true,
+            "alignment": "center"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "約5 cm × 5 cm",
+              "fontSize": 18,
+              "color": "#183B3B",
+              "bold": true,
+              "alignment": "center"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 132,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tofm98fu",
+      "id": "132",
+      "name": "footline",
+      "bbox": [
+        72,
+        2110,
+        1443,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#AAB5AE",
+      "lineWidth": 0
+    },
+    {
+      "order": 133,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8n65g3y9",
+      "id": "133",
+      "name": "foot",
+      "bbox": [
+        72,
+        2122,
+        1050,
+        38
+      ],
+      "geometry": "rect",
+      "text": "診療報酬・材料償還は最新の告示・通知・疑義解釈および各審査機関の判断を確認してください。",
+      "textPreview": "診療報酬・材料償還は最新の告示・通知・疑義解釈および各審査機関の判断を確認してください。",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "診療報酬・材料償還は最新の告示・通知・疑義解釈および各審査機関の判断を確認してください。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "診療報酬・材料償還は最新の告示・通知・疑義解釈および各審査機関の判断を確認してください。",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#6D8172",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "診療報酬・材料償還は最新の告示・通知・疑義解釈および各審査機関の判断を確認してください。",
+              "fontSize": 16,
+              "color": "#6D8172",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 134,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fqh4bix0",
+      "id": "134",
+      "name": "date",
+      "bbox": [
+        1180,
+        2118,
+        335,
+        35
+      ],
+      "geometry": "rect",
+      "text": "2026年8月 大政作成",
+      "textPreview": "2026年8月 大政作成",
+      "resolvedFontSize": 16,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 16,
+        "typeface": "+mn-lt",
+        "color": "#1C292C",
+        "bold": true,
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "2026年8月 大政作成"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "2026年8月 大政作成",
+          "resolvedTextStyle": {
+            "fontSize": 16,
+            "color": "#1C292C",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "2026年8月 大政作成",
+              "fontSize": 16,
+              "color": "#1C292C",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 135,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uponidgf",
+      "id": "135",
+      "name": "credit",
+      "bbox": [
+        1180,
+        2155,
+        335,
+        28
+      ],
+      "geometry": "rect",
+      "text": "Created by Kosei Omasa",
+      "textPreview": "Created by Kosei Omasa",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13,
+        "typeface": "+mn-lt",
+        "color": "#6D8172",
+        "alignment": "right",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Created by Kosei Omasa"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Created by Kosei Omasa",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "color": "#6D8172",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Created by Kosei Omasa",
+              "fontSize": 13,
+              "color": "#6D8172",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

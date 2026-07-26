@@ -11,6 +11,8 @@ const tabs = [
 export default function SectionTabs() {
   const pathname = usePathname();
 
+  if (pathname === "/") return null;
+
   return (
     <nav className="sticky top-[68px] z-30 border-b border-slate-200/80 bg-[#F7F9FB]/90 backdrop-blur-xl" aria-label="主要機能">
       <div className="mx-auto grid max-w-5xl grid-cols-2 gap-2 px-4 py-2.5">

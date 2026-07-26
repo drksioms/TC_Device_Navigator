@@ -1,0 +1,122 @@
+{"kind":"deck","id":"pr/q8c2ux","name":"Deck"}
+{"kind":"layout","layoutId":"05b30a95-382b-4fc2-9faf-a2994045a48e","name":"Master","type":"master"}
+{"kind":"layout","layoutId":"2deef7de-f7b7-4ca7-bf19-04fe926577b5","name":"Title Slide","type":"title"}
+{"kind":"slide","id":"sl/9uglyz","slide":1,"title":"疾患から、迷わず確認。","textShapes":78}
+{"kind":"shape","id":"sh/8v6tkvyl","slide":1,"name":"hero","bbox":[0,0,1587,420]}
+{"kind":"shape","id":"sh/nuxcbqx0","slide":1,"name":"hero-cyan","bbox":[0,0,1587,18]}
+{"kind":"textbox","id":"sh/mtobilgf","slide":1,"name":"catch","text":"疾患から、迷わず確認。","textPreview":"疾患から、迷わず確認。","textChars":11,"textLines":1,"bbox":[74,48,900,55]}
+{"kind":"textbox","id":"sh/x0zuh0f2","slide":1,"name":"title","text":"体温管理療法","textPreview":"体温管理療法","textChars":6,"textLines":1,"bbox":[70,103,950,110]}
+{"kind":"textbox","id":"sh/wzqdofeh","slide":1,"name":"sub","text":"疾患別 保険適応・デバイスガイド","textPreview":"疾患別 保険適応・デバイスガイド","textChars":16,"textLines":1,"bbox":[76,220,800,50]}
+{"kind":"textbox","id":"sh/vyhcfaxc","slide":1,"name":"names","text":"L008-2 体温維持療法　｜　L008-3 体温調節療法","textPreview":"L008-2 体温維持療法　｜　L008-3 体温調節療法","textChars":29,"textLines":1,"bbox":[78,286,900,36]}
+{"kind":"shape","id":"sh/ax8vm5gr","slide":1,"name":"five","bbox":[1110,58,405,250]}
+{"kind":"textbox","id":"sh/5ojulkfe","slide":1,"name":"five-num","text":"5","textPreview":"5","textChars":1,"textLines":1,"bbox":[1135,52,155,180]}
+{"kind":"textbox","id":"sh/k3qdsfet","slide":1,"name":"five-copy","text":"疾患を\n1枚で確認","textPreview":"疾患を | 1枚で確認","textChars":9,"textLines":2,"bbox":[1280,80,205,125]}
+{"kind":"shape","id":"sh/mhszapkz","slide":1,"name":"year","bbox":[1135,240,355,50]}
+{"kind":"textbox","id":"sh/ni1gjulk","slide":1,"name":"yeart","text":"令和8年度診療報酬対応","textPreview":"令和8年度診療報酬対応","textChars":11,"textLines":1,"bbox":[1145,240,335,50]}
+{"kind":"textbox","id":"sh/8jahcz25","slide":1,"name":"legend","text":"青＝診療報酬　緑＝デバイス　橙＝材料償還　赤＝必須・注意","textPreview":"青＝診療報酬　緑＝デバイス　橙＝材料償還　赤＝必須・注意","textChars":28,"textLines":1,"bbox":[76,350,1200,40]}
+{"kind":"shape","id":"sh/9k3yl43q","slide":1,"name":"blk-01","bbox":[72,458,700,310]}
+{"kind":"shape","id":"sh/alczepkb","slide":1,"name":"num-01","bbox":[72,458,114,310]}
+{"kind":"textbox","id":"sh/vmlgnulw","slide":1,"name":"numt-01","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[72,470,114,76]}
+{"kind":"textbox","id":"sh/wnuhgz2h","slide":1,"name":"numword-01","text":"DISEASE","textPreview":"DISEASE","textChars":7,"textLines":1,"bbox":[72,542,114,30]}
+{"kind":"textbox","id":"sh/x83yp4j2","slide":1,"name":"title-01","text":"心停止・心拍再開後","textPreview":"心停止・心拍再開後","textChars":9,"textLines":1,"bbox":[212,476,536,48]}
+{"kind":"textbox","id":"sh/qp8f25k7","slide":1,"name":"crit-01","text":"直腸温36℃以下を24時間以上維持","textPreview":"直腸温36℃以下を24時間以上維持","textChars":17,"textLines":1,"bbox":[212,526,536,54]}
+{"kind":"shape","id":"sh/bqhgbalc","slide":1,"name":"code-01","bbox":[212,590,250,92]}
+{"kind":"textbox","id":"sh/fuxw3614","slide":1,"name":"codet-01","text":"L008-2","textPreview":"L008-2","textChars":6,"textLines":1,"bbox":[226,595,222,36]}
+{"kind":"textbox","id":"sh/etova10z","slide":1,"name":"point-01","text":"12,200点／日\n最大3日","textPreview":"12,200点／日 | 最大3日","textChars":14,"textLines":2,"bbox":[226,628,222,48]}
+{"kind":"shape","id":"sh/1wfe5gja","slide":1,"name":"dev-01","bbox":[478,590,270,42]}
+{"kind":"textbox","id":"sh/gv6dcbip","slide":1,"name":"devt-01","text":"ICY／Arctic Sun／Medi-Therm","textPreview":"ICY／Arctic Sun／Medi-Therm","textChars":25,"textLines":1,"bbox":[492,590,242,42]}
+{"kind":"shape","id":"sh/rqdczm18","slide":1,"name":"mat-01","bbox":[478,640,270,42]}
+{"kind":"textbox","id":"sh/6p4v610n","slide":1,"name":"matt-01","text":"ICY 81,100円｜体表面：個別償還なし","textPreview":"ICY 81,100円｜体表面：個別償還なし","textChars":22,"textLines":1,"bbox":[492,640,242,42]}
+{"kind":"shape","id":"sh/tsve1wje","slide":1,"name":"blk-02","bbox":[815,458,700,310]}
+{"kind":"shape","id":"sh/srmd8rit","slide":1,"name":"num-02","bbox":[815,458,114,310]}
+{"kind":"textbox","id":"sh/bmhwbq1c","slide":1,"name":"numt-02","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[815,470,114,76]}
+{"kind":"textbox","id":"sh/ql8vil0r","slide":1,"name":"numword-02","text":"DISEASE","textPreview":"DISEASE","textChars":7,"textLines":1,"bbox":[815,542,114,30]}
+{"kind":"textbox","id":"sh/87itcny9","slide":1,"name":"title-02","text":"重症頭部外傷（体温維持）","textPreview":"重症頭部外傷（体温維持）","textChars":12,"textLines":1,"bbox":[955,476,536,48]}
+{"kind":"textbox","id":"sh/98ra5szu","slide":1,"name":"crit-02","text":"GCS 8以下／脳浮腫または頭蓋内血腫","textPreview":"GCS 8以下／脳浮腫または頭蓋内血腫","textChars":19,"textLines":1,"bbox":[955,526,536,54]}
+{"kind":"shape","id":"sh/m50badgj","slide":1,"name":"icp","bbox":[955,583,536,46]}
+{"kind":"textbox","id":"sh/n69s3ih4","slide":1,"name":"icpt","text":"ICP monitoring 必須","textPreview":"ICP monitoring 必須","textChars":17,"textLines":1,"bbox":[965,583,516,46]}
+{"kind":"shape","id":"sh/wv2tgnyl","slide":1,"name":"code-02","bbox":[955,641,250,92]}
+{"kind":"textbox","id":"sh/hwba9sz6","slide":1,"name":"codet-02","text":"L008-2","textPreview":"L008-2","textChars":6,"textLines":1,"bbox":[969,646,222,36]}
+{"kind":"textbox","id":"sh/ut0bexgf","slide":1,"name":"point-02","text":"12,200点／日\n最大3日","textPreview":"12,200点／日 | 最大3日","textChars":14,"textLines":2,"bbox":[969,679,222,48]}
+{"kind":"shape","id":"sh/vuts7ih0","slide":1,"name":"dev-02","bbox":[1221,641,270,42]}
+{"kind":"textbox","id":"sh/4z2tk7yh","slide":1,"name":"devt-02","text":"ICY／COOL LINE／Arctic Sun／Medi-Therm","textPreview":"ICY／COOL LINE／Arctic Sun／Medi-Therm","textChars":35,"textLines":1,"bbox":[1235,641,242,42]}
+{"kind":"shape","id":"sh/50badcz2","slide":1,"name":"mat-02","bbox":[1221,691,270,42]}
+{"kind":"textbox","id":"sh/5wj2d8z6","slide":1,"name":"matt-02","text":"ICY 81,100円｜COOL LINE 77,400円","textPreview":"ICY 81,100円｜COOL LINE 77,400円","textChars":29,"textLines":1,"bbox":[1235,691,242,42]}
+{"kind":"shape","id":"sh/4va143yl","slide":1,"name":"blk-03","bbox":[72,800,455,330]}
+{"kind":"shape","id":"sh/3u1kbyh0","slide":1,"name":"num-03","bbox":[72,800,114,330]}
+{"kind":"textbox","id":"sh/itsj2tgf","slide":1,"name":"numt-03","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[72,812,114,76]}
+{"kind":"textbox","id":"sh/hsj29ozu","slide":1,"name":"numword-03","text":"DISEASE","textPreview":"DISEASE","textChars":7,"textLines":1,"bbox":[72,884,114,30]}
+{"kind":"textbox","id":"sh/wra10jyp","slide":1,"name":"title-03","text":"SAH／頭部外傷の発熱管理","textPreview":"SAH／頭部外傷の発熱管理","textChars":13,"textLines":1,"bbox":[212,818,291,48]}
+{"kind":"textbox","id":"sh/vqhk7eh4","slide":1,"name":"crit-03","text":"急性重症脳障害を伴う発熱","textPreview":"急性重症脳障害を伴う発熱","textChars":12,"textLines":1,"bbox":[212,868,291,54]}
+{"kind":"shape","id":"sh/up8jytgj","slide":1,"name":"code-03","bbox":[212,932,291,86]}
+{"kind":"textbox","id":"sh/1o32lsze","slide":1,"name":"codet-03","text":"L008-3①","textPreview":"L008-3①","textChars":7,"textLines":1,"bbox":[224,936,110,32]}
+{"kind":"textbox","id":"sh/0nulcnyt","slide":1,"name":"point-03","text":"5,000点\n／一連","textPreview":"5,000点 | ／一連","textChars":10,"textLines":2,"bbox":[334,935,169,78]}
+{"kind":"shape","id":"sh/y9oz6pwb","slide":1,"name":"dev-03","bbox":[212,1026,291,42]}
+{"kind":"textbox","id":"sh/zaxgfaxw","slide":1,"name":"devt-03","text":"COOL LINE","textPreview":"COOL LINE","textChars":9,"textLines":1,"bbox":[224,1026,267,42]}
+{"kind":"shape","id":"sh/kb6h8feh","slide":1,"name":"mat-03","bbox":[212,1076,291,42]}
+{"kind":"textbox","id":"sh/lwfihkfm","slide":1,"name":"matt-03","text":"77,400円","textPreview":"77,400円","textChars":7,"textLines":1,"bbox":[224,1076,267,42]}
+{"kind":"shape","id":"sh/a54z25wz","slide":1,"name":"blk-04","bbox":[566,800,455,330]}
+{"kind":"shape","id":"sh/b6dgbaxk","slide":1,"name":"num-04","bbox":[566,800,114,330]}
+{"kind":"textbox","id":"sh/c7mh4fe5","slide":1,"name":"numt-04","text":"04","textPreview":"04","textChars":2,"textLines":1,"bbox":[566,812,114,76]}
+{"kind":"textbox","id":"sh/x8fydkfq","slide":1,"name":"numword-04","text":"DISEASE","textPreview":"DISEASE","textChars":7,"textLines":1,"bbox":[566,884,114,30]}
+{"kind":"textbox","id":"sh/u18ze9wj","slide":1,"name":"title-04","text":"重症熱中症","textPreview":"重症熱中症","textChars":5,"textLines":1,"bbox":[706,818,291,48]}
+{"kind":"textbox","id":"sh/v2h0nex4","slide":1,"name":"crit-04","text":"深部体温40℃以上\nかつ GCS 8以下","textPreview":"深部体温40℃以上 | かつ GCS 8以下","textChars":20,"textLines":2,"bbox":[706,868,291,54]}
+{"kind":"shape","id":"sh/r69wz6dg","slide":1,"name":"code-04","bbox":[706,932,291,86]}
+{"kind":"textbox","id":"sh/ql0v61cv","slide":1,"name":"codet-04","text":"L008-3","textPreview":"L008-3","textChars":6,"textLines":1,"bbox":[718,936,110,32]}
+{"kind":"textbox","id":"sh/d8be1wvm","slide":1,"name":"point-04","text":"①5,000点\n②11,000点","textPreview":"①5,000点 | ②11,000点","textChars":16,"textLines":2,"bbox":[828,935,169,78]}
+{"kind":"shape","id":"sh/s7id8ru1","slide":1,"name":"dev-04","bbox":[706,1026,291,42]}
+{"kind":"textbox","id":"sh/fatw36dc","slide":1,"name":"devt-04","text":"①COOL LINE\n②Arctic Sun／Medi-Therm","textPreview":"①COOL LINE | ②Arctic Sun／Medi-Therm","textChars":33,"textLines":2,"bbox":[718,1026,267,42]}
+{"kind":"shape","id":"sh/e9kfa1cr","slide":1,"name":"mat-04","bbox":[706,1076,291,42]}
+{"kind":"textbox","id":"sh/1cbe5gvi","slide":1,"name":"matt-04","text":"COOL LINE 77,400円\n体表面：個別償還なし","textPreview":"COOL LINE 77,400円 | 体表面：個別償還なし","textChars":28,"textLines":2,"bbox":[718,1076,267,42]}
+{"kind":"shape","id":"sh/0b2xcbux","slide":1,"name":"blk-05","bbox":[1060,800,455,330]}
+{"kind":"shape","id":"sh/netw7qdo","slide":1,"name":"num-05","bbox":[1060,800,114,330]}
+{"kind":"textbox","id":"sh/2dkfelc3","slide":1,"name":"numt-05","text":"05","textPreview":"05","textChars":2,"textLines":1,"bbox":[1060,812,114,76]}
+{"kind":"textbox","id":"sh/k3md4va1","slide":1,"name":"numword-05","text":"DISEASE","textPreview":"DISEASE","textChars":7,"textLines":1,"bbox":[1060,884,114,30]}
+{"kind":"textbox","id":"sh/l4vexgrm","slide":1,"name":"title-05","text":"偶発性低体温症","textPreview":"偶発性低体温症","textChars":7,"textLines":1,"bbox":[1200,818,291,48]}
+{"kind":"textbox","id":"sh/yh4v2lsb","slide":1,"name":"crit-05","text":"深部体温32℃以下","textPreview":"深部体温32℃以下","textChars":9,"textLines":1,"bbox":[1200,868,291,54]}
+{"kind":"shape","id":"sh/zidwvq9g","slide":1,"name":"code-05","bbox":[1200,932,291,86]}
+{"kind":"textbox","id":"sh/cf2d0ba5","slide":1,"name":"codet-05","text":"L008-3","textPreview":"L008-3","textChars":6,"textLines":1,"bbox":[1212,936,110,32]}
+{"kind":"textbox","id":"sh/xgvutgbq","slide":1,"name":"point-05","text":"①5,000点\n②11,000点","textPreview":"①5,000点 | ②11,000点","textChars":16,"textLines":2,"bbox":[1322,935,169,78]}
+{"kind":"shape","id":"sh/adkvy1sz","slide":1,"name":"dev-05","bbox":[1200,1026,291,42]}
+{"kind":"textbox","id":"sh/betcr6tk","slide":1,"name":"devt-05","text":"①血管内\n②Arctic Sun／Medi-Therm","textPreview":"①血管内 | ②Arctic Sun／Medi-Therm","textChars":27,"textLines":2,"bbox":[1212,1026,267,42]}
+{"kind":"shape","id":"sh/ob2dwbat","slide":1,"name":"mat-05","bbox":[1200,1076,291,42]}
+{"kind":"textbox","id":"sh/pcbupwbe","slide":1,"name":"matt-05","text":"血管内：要確認\n体表面：個別償還なし","textPreview":"血管内：要確認 | 体表面：個別償還なし","textChars":18,"textLines":2,"bbox":[1212,1076,267,42]}
+{"kind":"shape","id":"sh/h8f29ob2","slide":1,"name":"big-rule","bbox":[72,1170,1443,8]}
+{"kind":"textbox","id":"sh/gn6l0juh","slide":1,"name":"devhead","text":"院内採用物品","textPreview":"院内採用物品","textChars":6,"textLines":1,"bbox":[72,1200,420,48]}
+{"kind":"textbox","id":"sh/vmxk7ytw","slide":1,"name":"devsub","text":"4 DEVICES","textPreview":"4 DEVICES","textChars":9,"textLines":1,"bbox":[1160,1200,355,48]}
+{"kind":"shape","id":"sh/ul43ytcr","slide":1,"name":"d-0","bbox":[72,1264,336,172]}
+{"kind":"textbox","id":"sh/pcf2d8be","slide":1,"name":"dn-0","text":"ICY","textPreview":"ICY","textChars":3,"textLines":1,"bbox":[92,1280,296,40]}
+{"kind":"textbox","id":"sh/4b6l43at","slide":1,"name":"dc-0","text":"81,100円","textPreview":"81,100円","textChars":7,"textLines":1,"bbox":[92,1322,296,40]}
+{"kind":"textbox","id":"sh/3axkbyt8","slide":1,"name":"dm-0","text":"血管内｜4日","textPreview":"血管内｜4日","textChars":6,"textLines":1,"bbox":[92,1370,296,34]}
+{"kind":"shape","id":"sh/29o32tsn","slide":1,"name":"d-1","bbox":[432,1264,336,172]}
+{"kind":"textbox","id":"sh/dgzmh8ba","slide":1,"name":"dn-1","text":"COOL LINE","textPreview":"COOL LINE","textChars":9,"textLines":1,"bbox":[452,1280,296,40]}
+{"kind":"textbox","id":"sh/cfql83ap","slide":1,"name":"dc-1","text":"77,400円","textPreview":"77,400円","textChars":7,"textLines":1,"bbox":[452,1322,296,40]}
+{"kind":"textbox","id":"sh/al0z25s7","slide":1,"name":"dm-1","text":"血管内｜7日","textPreview":"血管内｜7日","textChars":6,"textLines":1,"bbox":[452,1370,296,34]}
+{"kind":"shape","id":"sh/bm90ba9s","slide":1,"name":"d-2","bbox":[792,1264,336,172]}
+{"kind":"textbox","id":"sh/wn2h4fad","slide":1,"name":"dn-2","text":"Arctic Sun","textPreview":"Arctic Sun","textChars":10,"textLines":1,"bbox":[812,1280,296,40]}
+{"kind":"textbox","id":"sh/xobidkry","slide":1,"name":"dc-2","text":"個別償還なし","textPreview":"個別償還なし","textChars":6,"textLines":1,"bbox":[812,1322,296,40]}
+{"kind":"textbox","id":"sh/ypkz6psj","slide":1,"name":"dm-2","text":"体表面｜単回使用","textPreview":"体表面｜単回使用","textChars":8,"textLines":1,"bbox":[812,1370,296,34]}
+{"kind":"shape","id":"sh/jqt0fu9o","slide":1,"name":"d-3","bbox":[1152,1264,336,172]}
+{"kind":"textbox","id":"sh/kr2h8zq9","slide":1,"name":"dn-3","text":"Medi-Therm","textPreview":"Medi-Therm","textChars":10,"textLines":1,"bbox":[1172,1280,296,40]}
+{"kind":"textbox","id":"sh/lsbihkru","slide":1,"name":"dc-3","text":"個別償還なし","textPreview":"個別償還なし","textChars":6,"textLines":1,"bbox":[1172,1322,296,40]}
+{"kind":"textbox","id":"sh/6tkjap8f","slide":1,"name":"dm-3","text":"体表面｜再使用","textPreview":"体表面｜再使用","textChars":7,"textLines":1,"bbox":[1172,1370,296,34]}
+{"kind":"shape","id":"sh/7ed0ju90","slide":1,"name":"impact","bbox":[72,1480,1055,370]}
+{"kind":"textbox","id":"sh/8r25g7ih","slide":1,"name":"impacthead","text":"見落とせない","textPreview":"見落とせない","textChars":6,"textLines":1,"bbox":[98,1500,470,52]}
+{"kind":"textbox","id":"sh/9sb69sj2","slide":1,"name":"impactnum","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[745,1472,175,150]}
+{"kind":"textbox","id":"sh/mpknex0b","slide":1,"name":"impactword","text":"POINTS","textPreview":"POINTS","textChars":6,"textLines":1,"bbox":[905,1510,190,45]}
+{"kind":"textbox","id":"sh/7qto721w","slide":1,"name":"pnum-0","text":"01","textPreview":"01","textChars":2,"textLines":1,"bbox":[98,1580,60,52]}
+{"kind":"textbox","id":"sh/wvmp47id","slide":1,"name":"pt-0","text":"L008-2はデバイスを問わない処置料","textPreview":"L008-2はデバイスを問わない処置料","textChars":19,"textLines":1,"bbox":[170,1580,880,52]}
+{"kind":"textbox","id":"sh/hwv6dcjy","slide":1,"name":"pnum-1","text":"02","textPreview":"02","textChars":2,"textLines":1,"bbox":[98,1656,60,52]}
+{"kind":"textbox","id":"sh/ut4n2x07","slide":1,"name":"pt-1","text":"診療報酬と材料償還は別判定","textPreview":"診療報酬と材料償還は別判定","textChars":13,"textLines":1,"bbox":[170,1656,880,52]}
+{"kind":"textbox","id":"sh/vudob21s","slide":1,"name":"pnum-2","text":"03","textPreview":"03","textChars":2,"textLines":1,"bbox":[98,1732,60,52]}
+{"kind":"textbox","id":"sh/czi58n29","slide":1,"name":"pt-2","text":"COOL LINE＋L008-2\n算定実績あり／厚労省正式見解待ち","textPreview":"COOL LINE＋L008-2 | 算定実績あり／厚労省正式見解待ち","textChars":33,"textLines":2,"bbox":[170,1732,880,52]}
+{"kind":"shape","id":"sh/x0r618ju","slide":1,"name":"icp2","bbox":[72,1880,1055,110]}
+{"kind":"textbox","id":"sh/feh87qlc","slide":1,"name":"icp2small","text":"重症頭部外傷","textPreview":"重症頭部外傷","textChars":6,"textLines":1,"bbox":[98,1893,300,30]}
+{"kind":"textbox","id":"sh/ed8relkr","slide":1,"name":"icp2big","text":"ICP monitoring 必須","textPreview":"ICP monitoring 必須","textChars":17,"textLines":1,"bbox":[98,1920,980,54]}
+{"kind":"shape","id":"sh/1gzq9g32","slide":1,"name":"qr","bbox":[1260,1490,189,189]}
+{"kind":"textbox","id":"sh/0fq9gv2x","slide":1,"name":"qrt","text":"TC Device Navigator\nQRコード貼付欄\n約5 cm × 5 cm","textPreview":"TC Device Navigator | QRコード貼付欄 | 約5 cm × 5 cm","textChars":41,"textLines":3,"bbox":[1272,1532,165,100]}
+{"kind":"shape","id":"sh/rqx836l0","slide":1,"name":"footer","bbox":[0,2070,1587,175]}
+{"kind":"textbox","id":"sh/qpora1kf","slide":1,"name":"foot","text":"診療報酬・材料償還は最新の告示・通知・疑義解釈および各審査機関の判断を確認してください。","textPreview":"診療報酬・材料償還は最新の告示・通知・疑義解釈および各審査機関の判断を確認してください。","textChars":44,"textLines":1,"bbox":[72,2100,1050,38]}
+{"kind":"textbox","id":"sh/dcfq5g36","slide":1,"name":"date","text":"2026年8月 大政作成","textPreview":"2026年8月 大政作成","textChars":12,"textLines":1,"bbox":[1180,2090,335,35]}
+{"kind":"textbox","id":"sh/sr69cb2l","slide":1,"name":"credit","text":"Created by Kosei Omasa","textPreview":"Created by Kosei Omasa","textChars":22,"textLines":1,"bbox":[1180,2130,335,28]}
+{"kind":"notes","id":"nt/9uglyz","slide":1,"text":""}
