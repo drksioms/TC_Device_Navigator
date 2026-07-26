@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-shell {
+  background:
+    radial-gradient(circle at 8% 5%, rgba(23, 105, 170, 0.09), transparent 28rem),
+    radial-gradient(circle at 92% 18%, rgba(46, 125, 90, 0.07), transparent 24rem),
+    radial-gradient(circle at 50% 92%, rgba(216, 109, 24, 0.05), transparent 28rem),
+    #f7f9fb;
+}
+
+::selection {
+  background: #b9d9ed;
+  color: #12324a;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
