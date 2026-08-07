@@ -27,7 +27,7 @@ export default async function NavigatorPage({ params }: PageProps) {
   if (!scenario) notFound();
 
   const warnings =
-    scenario.id === "post_rosc"
+    scenario.id === "post_rosc" || scenario.id === "severe_tbi_ttm"
       ? scenario.warnings.filter((warning) => !warning.includes("COOL LINE"))
       : scenario.warnings;
   const displayScenario =
@@ -38,11 +38,14 @@ export default async function NavigatorPage({ params }: PageProps) {
           warnings,
         }
       : scenario;
+  const scenarioDevices = getDevicesForScenario(scenario).filter(
+    (device) => !(scenario.id === "severe_tbi_ttm" && device.id === "cool_line"),
+  );
 
   return (
     <StepNavigator
       scenario={displayScenario}
-      devices={getDevicesForScenario(scenario)}
+      devices={scenarioDevices}
       warnings={warnings}
     />
   );

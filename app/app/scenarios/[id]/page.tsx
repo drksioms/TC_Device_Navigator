@@ -35,13 +35,15 @@ export default async function ScenarioResultPage({ params }: PageProps) {
   const scenario = getScenario(id);
   if (!scenario) notFound();
 
-  const scenarioDevices = getDevicesForScenario(scenario);
   const isSevereTbi = scenario.id === "severe_tbi_ttm";
+  const scenarioDevices = getDevicesForScenario(scenario).filter(
+    (device) => !(isSevereTbi && device.id === "cool_line"),
+  );
   const criteria = scenario.criteria.filter(
     (criterion) => criterion !== "ICP monitoring必須",
   );
   const warnings =
-    scenario.id === "post_rosc"
+    scenario.id === "post_rosc" || isSevereTbi
       ? scenario.warnings.filter((warning) => !warning.includes("COOL LINE"))
       : scenario.warnings;
 
@@ -67,10 +69,11 @@ export default async function ScenarioResultPage({ params }: PageProps) {
           role="alert"
           className="mt-6 rounded-2xl border-2 border-red-700 bg-red-50 px-5 py-5 text-center text-red-800 shadow-sm"
         >
-          <p className="text-sm font-extrabold">必須条件</p>
+          <p className="text-sm font-extrabold">L008-2 必須条件</p>
           <p className="mt-1 text-2xl font-black tracking-tight sm:text-3xl">
             ICP monitoring 必須
           </p>
+          <p className="mt-2 font-bold">ICY・Medi-Therm・Arctic Sunは対象／COOL LINEは対象外</p>
         </div>
       )}
 

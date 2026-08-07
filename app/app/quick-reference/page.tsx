@@ -22,13 +22,12 @@ const referenceByDevice = {
     displaySystem: "Thermogard",
     color: "border-[#2E7D5A] bg-[#F0F8F4]",
     insertionSite: "内頸・鎖骨下・大腿静脈",
-    reimbursements: ["L008-3①", "L008-2※"],
+    reimbursements: ["L008-3①"],
     indications: [
       "SAH／頭部外傷の発熱管理",
       "重症熱中症",
-      "重症頭部外傷（体温維持）※",
     ],
-    caution: "※L008-2併算定実績あり。厚労省正式見解待ち",
+    caution: "重症頭部外傷のL008-2はCOOL LINEでは算定不可",
   },
   arctic_sun: {
     displaySystem: "Arctic Sun 5000",
@@ -41,7 +40,7 @@ const referenceByDevice = {
       "重症熱中症",
       "偶発性低体温症",
     ],
-    caution: "ジェルパッドは単回使用。個別材料償還なし",
+    caution: "重症頭部外傷のL008-2はICP monitoringが必要。ジェルパッドは単回使用、個別材料償還なし",
   },
   medi_therm: {
     displaySystem: "Medi-Therm II",
@@ -54,7 +53,7 @@ const referenceByDevice = {
       "重症熱中症",
       "偶発性低体温症",
     ],
-    caution: "東部病院では再使用型。個別材料償還なし",
+    caution: "重症頭部外傷のL008-2はICP monitoringが必要。東部病院では再使用型、個別材料償還なし",
   },
 } as const;
 
@@ -64,7 +63,7 @@ const reimbursementDetails = [
     name: "体温維持療法",
     points: "12,200点／日",
     limit: "開始日から最大3日",
-    deviceRule: "使用デバイスを問わない処置料",
+    deviceRule: "重症頭部外傷ではICP monitoring必須。COOL LINEは対象外",
     targets: [
       "心停止・心拍再開後：目標体温36℃以下を24時間以上維持",
       "重症頭部外傷：GCS 8以下かつ脳浮腫または頭蓋内血腫",

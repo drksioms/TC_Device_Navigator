@@ -92,6 +92,12 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
   const selectedDevice = devices.find(
     (device) => device.id === selectedDeviceId,
   );
+  const isSevereTbi = scenario.id === "severe_tbi_ttm";
+  const severeTbiL0082Eligible =
+    isSevereTbi &&
+    allCriteriaMet &&
+    Boolean(selectedDevice) &&
+    selectedDevice?.id !== "cool_line";
   const availableDevices = devices.filter((device) => {
     if (thermogardStatus === "unavailable" || coolingRoute === "surface") {
       return device.system !== "Thermogard";
@@ -101,11 +107,8 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
     }
     return true;
   });
-  const isL0082CoolLine =
-    selectedDevice?.id === "cool_line" &&
-    scenario.reimbursement.some((item) => item.code === "L008-2");
   const visibleWarnings = warnings.filter(
-    (warning) => !warning.includes("COOL LINE") || isL0082CoolLine,
+    (warning) => !warning.includes("COOL LINE"),
   );
   const isSevereHeatstroke = scenario.id === "severe_heatstroke";
   const shouldChooseCoolingRoute =
@@ -238,7 +241,9 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
             {allCriteriaMet ? (
               <div className="mt-5 rounded-2xl border-2 border-blue-600 bg-blue-50 p-5">
                 <p className="font-black text-blue-950">
-                  入力上、表示された算定条件をすべて満たしています
+                  {isSevereTbi
+                    ? "患者・治療条件を満たしています。COOL LINE以外の対象デバイス選択後にL008-2が確定します"
+                    : "入力上、表示された算定条件をすべて満たしています"}
                 </p>
                 <div className="mt-4 space-y-3">
                   {scenario.reimbursement.map((item) => (
@@ -274,7 +279,9 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
               </div>
             )}
             <p className="mt-4 text-sm leading-6 text-slate-600">
-              L008-2を含む処置料は、特定デバイスではなく患者・治療条件に基づいて確認します。
+              {isSevereTbi
+                ? "重症頭部外傷のL008-2は、この患者・治療条件に加えてICP monitoringが必要です。ICY・Medi-Therm・Arctic Sunは対象、COOL LINEは対象外です。"
+                : "処置料は患者・治療条件に基づいて確認します。"}
             </p>
           </section>
         )}
@@ -458,10 +465,10 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
             )}
             {scenario.id === "severe_tbi_ttm" &&
               availableDevices.some((device) => device.id === "icy") && (
-                <div className="mt-4 rounded-2xl border-2 border-[#1769AA] bg-[#EAF4FB] p-5">
-                  <p className="font-black text-[#12324A]">体格が大きい場合</p>
-                  <p className="mt-1 font-bold leading-6 text-[#1769AA]">
-                    ICYの挿入を検討してください。
+                <div className="mt-4 rounded-2xl border-2 border-red-600 bg-red-50 p-5">
+                  <p className="text-lg font-black text-red-900">L008-2はICP monitoring必須</p>
+                  <p className="mt-1 font-bold leading-6 text-red-800">
+                    ICY・Medi-Therm・Arctic Sunは算定対象です。COOL LINEでは算定できません。
                   </p>
                 </div>
               )}
@@ -508,6 +515,11 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
                 >
                   <span className="flex items-start justify-between gap-3">
                     <span>
+                      {isSevereTbi && device.id === "icy" && (
+                        <span className="mb-3 inline-flex rounded-full bg-[#1769AA] px-3 py-1 text-xs font-black tracking-wide text-white shadow-sm">
+                          このフローの第一選択
+                        </span>
+                      )}
                       <span className="block text-xl font-black text-emerald-950">
                         {device.name}
                       </span>
@@ -520,6 +532,15 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
                       {insertionSite(device.id) && (
                         <span className="mt-2 block text-sm font-black text-[#12324A]">
                           挿入部位：{insertionSite(device.id)}
+                        </span>
+                      )}
+                      {isSevereTbi && (
+                        <span className={`mt-2 block text-sm font-black ${
+                          device.id === "cool_line" ? "text-red-800" : "text-blue-800"
+                        }`}>
+                          {device.id === "cool_line"
+                            ? "L008-2算定対象外"
+                            : "ICP monitoring実施時：L008-2算定対象"}
                         </span>
                       )}
                     </span>
@@ -546,7 +567,21 @@ export default function StepNavigator({ scenario, devices, warnings }: Props) {
 
             <div className="mt-5 rounded-2xl border border-blue-200 bg-blue-50 p-5">
               <p className="text-sm font-bold text-blue-800">診療報酬</p>
-              {allCriteriaMet ? (
+              {isSevereTbi ? (
+                severeTbiL0082Eligible ? (
+                  <div className="mt-3 flex flex-wrap items-baseline justify-between gap-2">
+                    <span className="font-black text-blue-950">L008-2</span>
+                    <span className="font-black text-blue-950">12,200点</span>
+                  </div>
+                ) : (
+                  <div role="alert" className="mt-3 rounded-xl border border-red-300 bg-red-50 p-4 text-red-900">
+                    <p className="font-black">L008-2は算定対象外</p>
+                    <p className="mt-1 text-sm font-bold leading-6">
+                      ICP monitoringが必要です。ICY・Medi-Therm・Arctic Sunは対象、COOL LINEは対象外です。
+                    </p>
+                  </div>
+                )
+              ) : allCriteriaMet ? (
                 <div className="mt-3 space-y-2">
                   {scenario.reimbursement.map((item) => (
                     <div key={item.code} className="flex flex-wrap items-baseline justify-between gap-2">
